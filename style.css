@@ -1,0 +1,106 @@
+/* 🌍 Body */
+body {
+  font-family: Arial, sans-serif;
+  background: #87ceeb;          /* light blue background */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+  transition: background 0.4s, color 0.4s;
+}
+
+/* 🌙 Dark Mode */
+body.dark {
+  background: #121212;
+  color: white;
+}
+
+/* 📦 Weather Box */
+.weather-box {
+  background: white;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.2);
+  text-align: center;
+  width: 300px;
+  transition: background 0.4s, color 0.4s;
+}
+
+body.dark .weather-box {
+  background: #1e1e1e;
+  color: white;
+}
+
+/* 📝 Input */
+.weather-box input {
+  width: 90%;
+  padding: 10px;
+  margin-bottom: 10px;
+  border-radius: 25px;  /* rounded input */
+  border: 1px solid #ccc;
+  outline: none;
+  transition: border 0.3s;
+}
+
+body.dark .weather-box input {
+  background: #333;
+  color: white;
+  border: 1px solid #555;
+}
+
+/* 🔘 Button (Pill Shape) */
+.weather-box button {
+  padding: 10px 20px;
+  margin: 5px;
+  background: #007BFF;
+  color: white;
+  border: none;
+  cursor: pointer;
+  border-radius: 50px; /* pill shape */
+  transition: background 0.3s, transform 0.2s, box-shadow 0.2s;
+}
+
+.weather-box button:hover {
+  background: #0056b3;
+  transform: scale(1.05);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+
+/* 📊 Result */
+#result {
+  margin-top: 15px;
+  font-size: 16px;
+  transition: color 0.3s;
+}
+
+body.dark #result {
+  color: #f2f2f2;
+}
+
+/* 🌤 Weather Icon */
+#result img {
+  width: 80px;
+}
+
+/* 📱 Mobile Responsive */
+@media (max-width: 600px) {
+  .weather-box {
+    width: 90%;
+    padding: 20px;
+  }
+
+  .weather-box input {
+    width: 100%;
+    font-size: 16px;
+  }
+
+  .weather-box button {
+    width: 100%;
+    margin-top: 8px;
+  }
+
+  #result {
+    font-size: 15px;
+  }
+}
