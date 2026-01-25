@@ -1,0 +1,33 @@
+# Weather App
+
+A simple and interactive weather application that shows real-time weather information for any city worldwide.
+
+---
+
+## Description
+This Weather App allows users to search for a city and view its current weather conditions including temperature, humidity, wind speed, and a weather icon. It fetches real-time data from the OpenWeatherMap API.
+
+---
+
+## Features
+- Search weather by city name
+- Display current temperature, humidity, and wind speed
+- Show weather icons for better visualization
+- Responsive design (works on mobile and desktop)
+- Real-time weather updates
+
+---
+
+## Tech Stack
+- HTML, CSS, JavaScript
+- OpenWeatherMap API
+- Fetch API for real-time data
+
+---
+
+## Installation & Usage
+1. Clone the repository:
+2. Open `index.html` in your browser.
+3. Add your OpenWeatherMap API key in `script.js`:
+```javascript
+const apiKey = "YOUR_API_KEY_HERE";
